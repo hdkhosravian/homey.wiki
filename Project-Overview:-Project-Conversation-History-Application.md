@@ -102,8 +102,8 @@ We rely on well-established design patterns and principles to ensure that our ap
 - **Policy Pattern (via Pundit)**:
   - **Pundit** is used to manage permissions. By leveraging policies, we ensure that only users with the correct privileges can create, edit, or delete projects, comments, or status changes.
   
-- **Adapter Pattern (Future Integration)**:
-  - For future scalability, we've structured our code to allow for external integrations (e.g., sending notifications to external services like Slack). The adapter pattern will make it easy to plug in additional functionality without affecting the core logic.
+- **Adapter Pattern **:
+  - For scalability, we've structured our code to allow for better implementation. The adapter pattern will make it easy to plug in additional functionality without affecting the core logic.
 
 ---
 
